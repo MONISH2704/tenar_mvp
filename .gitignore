@@ -1,0 +1,103 @@
+# ===============================
+# 🔹 Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+
+# ===============================
+# 🔹 Environment & Secrets
+# ===============================
+.env
+.env.*
+*.env
+
+# Azure / secrets
+*.pem
+*.key
+*.crt
+
+# Key Vault dumps / configs (if any)
+secrets.json
+
+# ===============================
+# 🔹 Logs & Runtime Files
+# ===============================
+*.log
+logs/
+*.out
+
+# ===============================
+# 🔹 OS Files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# 🔹 IDE / Editor
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===============================
+# 🔹 Testing / Coverage
+# ===============================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ===============================
+# 🔹 Build / Packaging
+# ===============================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===============================
+# 🔹 Streamlit
+# ===============================
+.streamlit/secrets.toml
+
+# ===============================
+# 🔹 Azure / Deployment
+# ===============================
+.azure/
+*.bicepbuild
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+
+# ===============================
+# 🔹 Temporary Files
+# ===============================
+*.tmp
+*.bak
+*.cache
+
+# ===============================
+# 🔹 Database (just in case later)
+# ===============================
+*.db
+*.sqlite3
+
+# ===============================
+# 🔹 Node (only if added later)
+# ===============================
+node_modules/
+
+# ===============================
+# 🔹 Misc
+# ===============================
+*.zip
+*.tar
+*.gz
